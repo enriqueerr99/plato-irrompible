@@ -41,48 +41,53 @@ export default function PlatoIrrompible() {
     <div className="bg-white text-gray-900 font-sans">
       {/* HERO SECTION - Mobile First: Hook PRIMERO, Video DESPUÉS */}
       <section className="bg-gradient-to-b from-blue-900 to-blue-800 text-white py-8 px-4 md:py-16">
-        <div className="max-w-6xl mx-auto">
-          
-          {/* HEADLINE + HOOK - Primero (Antes que el video) */}
-          <div className="mb-8 md:mb-12 text-center md:text-left">
-            <div className="inline-block bg-blue-700 px-3 md:px-4 py-1 md:py-2 rounded-full text-xs md:text-sm font-bold mb-4 md:mb-6">
-              LA PRUEBA FINAL DE RESISTENCIA
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col lg:flex-row lg:items-start lg:gap-12">
+
+            {/* TEXT CONTENT - Left side on desktop */}
+            <div className="flex-1 mb-8 lg:mb-0 text-center lg:text-left">
+              {/* HEADLINE + HOOK - Primero (Antes que el video) */}
+              <div className="mb-8 md:mb-12">
+                <div className="inline-block bg-blue-700 px-3 md:px-4 py-1 md:py-2 rounded-full text-xs md:text-sm font-bold mb-4 md:mb-6">
+                  LA PRUEBA FINAL DE RESISTENCIA
+                </div>
+
+                <h1 className="text-3xl md:text-4xl lg:text-5xl font-black leading-tight mb-3 md:mb-4">
+                  Instala, cobra y olvídate.
+                  <br />
+                  <span className="text-green-400">El único plato que NUNCA se raja.</span>
+                </h1>
+
+                <p className="text-base md:text-lg lg:text-xl text-blue-100 leading-relaxed mb-6 md:mb-8">
+                  Míralo con tus ojos: <strong>Lo tiramos desde un 3º piso (15 metros) y sigue funcionando perfectamente.</strong>
+                </p>
+
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 md:gap-4 mb-6 md:mb-8 lg:items-start">
+                  <button
+                    onClick={() => setCalculatorOpen(true)}
+                    className="w-full sm:w-auto lg:w-full bg-green-500 text-white px-6 md:px-8 py-3 md:py-4 rounded-lg text-base md:text-lg font-bold hover:bg-green-600 transition transform hover:scale-105 active:scale-95"
+                  >
+                    Calcular mi riesgo anual
+                  </button>
+
+                  <a
+                    href="#video-proof"
+                    className="w-full sm:w-auto lg:w-full border-2 border-green-500 text-green-400 px-6 md:px-8 py-3 md:py-4 rounded-lg text-base md:text-lg font-bold hover:bg-green-500 hover:text-white transition transform hover:scale-105 active:scale-95 text-center"
+                  >
+                    Ver más videos
+                  </a>
+                </div>
+
+                <p className="text-xs md:text-sm text-blue-200 lg:hidden">
+                  ↓ Scroll para ver el video de caída desde 3er piso ↓
+                </p>
+              </div>
             </div>
-            
-            <h1 className="text-3xl md:text-5xl font-black leading-tight mb-3 md:mb-4">
-              Instala, cobra y olvídate.
-              <br />
-              <span className="text-green-400">El único plato que NUNCA se raja.</span>
-            </h1>
-            
-            <p className="text-base md:text-xl text-blue-100 leading-relaxed mb-6 md:mb-8 max-w-3xl">
-              Míralo con tus ojos: <strong>Lo tiramos desde un 3º piso (15 metros) y sigue funcionando perfectamente.</strong>
-            </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 md:gap-4 mb-6 md:mb-8">
-              <button
-                onClick={() => setCalculatorOpen(true)}
-                className="w-full sm:w-auto bg-green-500 text-white px-6 md:px-8 py-3 md:py-4 rounded-lg text-base md:text-lg font-bold hover:bg-green-600 transition transform hover:scale-105 active:scale-95"
-              >
-                Calcular mi riesgo anual
-              </button>
-              
-              <a 
-                href="#video-proof" 
-                className="w-full sm:w-auto border-2 border-green-500 text-green-400 px-6 md:px-8 py-3 md:py-4 rounded-lg text-base md:text-lg font-bold hover:bg-green-500 hover:text-white transition transform hover:scale-105 active:scale-95 text-center"
-              >
-                Ver más videos
-              </a>
-            </div>
-
-            <p className="text-xs md:text-sm text-blue-200">
-              ↓ Scroll para ver el video de caída desde 3er piso ↓
-            </p>
-          </div>
-
-          {/* VIDEO VERTICAL - Después del hook */}
-          <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-green-500 max-w-sm mx-auto md:max-w-md">
-            <div className="relative w-full bg-black" style={{ paddingBottom: '177.78%' }}>
+            {/* VIDEO VERTICAL - Right side on desktop */}
+            <div className="flex-shrink-0 w-full lg:w-auto lg:flex lg:justify-end">
+              <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-green-500 max-w-sm mx-auto md:max-w-md lg:max-w-sm w-full lg:w-80">
+                <div className="relative w-full bg-black" style={{ paddingBottom: '177.78%' }}>
               {/* Video vertical 9:16 */}
               <iframe
                 src="https://www.youtube.com/embed/XXXXXXXXXXXXX?autoplay=0&controls=1&modestbranding=1&rel=0"
@@ -116,9 +121,11 @@ export default function PlatoIrrompible() {
               <div className="absolute inset-0 flex items-center justify-center bg-black/20 hover:bg-black/40 transition cursor-pointer rounded-lg group">
                 <div className="text-5xl md:text-6xl opacity-80 group-hover:opacity-100 transition">▶️</div>
               </div>
+                </div>
+              </div>
             </div>
-          </div>
 
+          </div>
         </div>
       </section>
 

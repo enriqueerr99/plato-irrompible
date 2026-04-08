@@ -24,7 +24,9 @@
       "Bash(npm list:*)",
       "Bash(npx tailwindcss:*)",
       "Bash(npm uninstall:*)",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(gh pr create --title 'Setup PLATO Irrompible landing page' --body ':*)",
+      "Bash(ls -lh /c/Users/Enrique/Downloads/plato*)"
     ]
   }
 }
