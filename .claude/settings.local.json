@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -q files.zip)",
+      "Bash(cp /c/Users/Enrique/Downloads/BRIEFING-MAESTRO-CLAUDE-CODE.md /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(cp /c/Users/Enrique/Downloads/IMPLEMENTACION-DEPLOYMENT.md /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(cp /c/Users/Enrique/Downloads/plato-irrompible-landing.jsx /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(cp /c/Users/Enrique/Downloads/COPYWRITING-HORMOZI-VARIANTES.md /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(cp /c/Users/Enrique/Downloads/ESTRATEGIA-TRAFICO-EMBUDO.md /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(cp /c/Users/Enrique/Downloads/GUIA-INTEGRACION-VIDEOS.md /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(cp /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/plato-irrompible-landing.jsx /tmp/plato-web/src/App.jsx)",
+      "Read(//tmp/**)",
+      "Bash(npm run:*)",
+      "Bash(cp -r /tmp/plato-web/* /c/Users/Enrique/OneDrive/Documentos/Claude/Projects/PLATO/)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "mcp__d0121c73-68f5-4a08-a5a1-be873098d974__deploy_to_vercel",
+      "Bash(vercel --version)",
+      "Bash(vercel --prod --yes --confirm)",
+      "Bash(vercel --prod --yes -n \"plato-irrompible\")",
+      "Bash(npm list:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
