@@ -41,7 +41,7 @@ export default function PlatoIrrompible() {
     <div className="bg-white text-gray-900 font-sans">
       {/* HERO SECTION - Mobile First: Hook PRIMERO, Video DESPUÉS */}
       <section className="bg-gradient-to-b from-blue-900 to-blue-800 text-white py-8 px-4 md:py-16">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-full mx-auto">
           <div className="flex flex-col lg:flex-row lg:items-start lg:gap-12">
 
             {/* TEXT CONTENT - Left side on desktop */}
@@ -228,7 +228,7 @@ export default function PlatoIrrompible() {
 
       {/* THE PROBLEM SECTION - Agitar el dolor - Mobile First */}
       <section className="bg-gray-50 py-12 md:py-16 px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-full mx-auto">
           <h2 className="text-2xl md:text-3xl font-black text-center mb-8 md:mb-12 text-gray-900">
             ¿Cuánto cuesta realmente un plato barato?
           </h2>
@@ -286,7 +286,7 @@ export default function PlatoIrrompible() {
 
       {/* THE SOLUTION - PLATO IRROMPIBLE - Mobile First */}
       <section className="bg-white py-12 md:py-16 px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-full mx-auto">
           <h2 className="text-2xl md:text-3xl font-black text-center mb-8 text-gray-900">
             Presentamos: PLATO IRROMPIBLE
           </h2>
@@ -427,7 +427,7 @@ export default function PlatoIrrompible() {
 
       {/* VIDEO PROOF SECTION - Mobile First Vertical Videos */}
       <section id="video-proof" className="bg-blue-50 py-12 md:py-16 px-4">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-full mx-auto">
           <h2 className="text-2xl md:text-3xl font-black text-center mb-3 text-gray-900">
             LA PRUEBA QUE HABLA SOLA
           </h2>
@@ -561,7 +561,7 @@ export default function PlatoIrrompible() {
 
       {/* THE OFFER - Garantía Total - Mobile First */}
       <section className="bg-gradient-to-r from-blue-900 to-blue-800 text-white py-12 md:py-16 px-4">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-full mx-auto text-center">
           <h2 className="text-2xl md:text-3xl font-black mb-4 md:mb-6">
             La Garantía que Genera Confianza Real
           </h2>
@@ -697,7 +697,7 @@ export default function PlatoIrrompible() {
 
       {/* FOOTER - Mobile First */}
       <section className="bg-gray-900 text-white py-8 md:py-12 px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-full mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-6 md:mb-8">
             {/* Contacto directo */}
             <div className="text-center">
